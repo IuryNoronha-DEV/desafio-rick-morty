@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="./Mask group.png" type="image/x-icon">
+  <title>Rick and Morty</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-container">
+        <img src="./Mask group.png" alt="ADS Logo" class="logo-ads">
+        <img src="./logo.svg" alt="Rick and Morty Logo" class="logo-rick">
+      </div>
+
+      <ul>
+        <li><a href="#">Personagens</a></li>
+        <li><a href="#">Localizações</a></li>
+        <li><a href="#">Episódios</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <section class="chars">
+        <div class="filters">
+          <input type="text" id="name" placeholder="Filtrar por nome..." class="filter">
+        </div>
+
+        <div class="chars-container">
+          <!-- Os personagens serão carregados aqui -->
+        </div>
+
+        <button id="load-more">Carregar mais</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
